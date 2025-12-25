@@ -1,0 +1,26 @@
+# env files
+.env
+
+# test outputs
+output.json
+
+# builds
+builds/
+
+# tests
+test/
+
+# fetched data
+Fetched*/
+
+# ...
+injectKeyForBuild.sh
+
+# Python Repo
+contactscraper-py/
+
+# Fetched Websites
+Websites/
+
+# cities Files (for test as of now)
+*_cities
